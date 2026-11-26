@@ -1,9 +1,9 @@
 # Hibiki optional content
 
 Twelve optional Japanese and Mandarin vocabulary packs for Hibiki: Beginner 1/2,
-Intermediate 1/2, and Advanced 1/2 in each language. Each pack contains 20 entries,
-20 isolated human word recordings, and 20 complete human sentence recordings.
-Longer intermediate/advanced examples are preserved, up to about 18 seconds.
+Intermediate 1/2, and Advanced 1/2 in each language. Each pack contains 40 entries,
+40 isolated human word recordings, and 40 complete human sentence recordings.
+Longer intermediate/advanced examples are preserved in full.
 
 This repository contains content only. Hibiki application source is maintained
 separately and is not published here.
@@ -12,26 +12,30 @@ separately and is not published here.
 
 In Hibiki, open Words → Optional vocabulary packs and download a level. It becomes
 available in Word sets and works offline once installed. Alternatively download
-the corresponding `.hibikipack` file from the `packs-v1.0.1` release and choose
-Install from file. Version 1.0.1 archives require Hibiki 1.1.0 or later.
+the corresponding `.hibikipack` file from the `packs-v1.1.0` release and choose
+Install from file. These archives require the updated Hibiki app catalogue that
+includes the 40-word packs.
 The app checks actual AAC decoding support and selects a PCM WAV edition when
 needed. For manual transfer to a browser without AAC, choose `-wav.hibikipack`.
 
-Downloads are pinned to the `packs-v1.0.1` Git tag. Published files are immutable;
+Downloads are pinned to the `packs-v1.1.0` Git tag. Published files are immutable;
 future versions use a new tag and matching app catalogue. `catalogue.json` gives
 actual archive sizes, SHA-256 hashes, file indexes, and playback metadata. The
 twelve language/level JSON files retain full individual recording, dictionary,
 text, and translation provenance. They are the source export revision, which is
 versioned separately from the installable archive format.
-The earlier `packs-v1` preview remains available for existing installations;
-current apps offer the explicit 1.0.1 update while preserving saved reviews.
+The earlier `packs-v1` and `packs-v1.0.1` previews remain available for existing
+installations. Current apps offer the explicit 1.1.0 update while preserving
+saved reviews. Each pack retains its original 20 entries in their original order;
+the additional 20 unlock only after the update succeeds.
 
 ## Review status
 
-All 480 recordings have been prepared and checked for decoding, duration, signal,
+All 960 recordings are checked for decoding, duration, signal,
 and matching hashes. Text review corrected five Japanese examples that previously
 matched the wrong sense or reading. Fourteen additional examples were replaced
-to preserve unique sentence ownership across all 439 distinct installed words.
+to preserve unique sentence ownership in the earlier release. The expansion
+also uses distinct sentence examples for its additional words.
 These are **preview packs**: native editorial
 and listening review is still pending. The levels are teaching groupings, not
 certified JLPT or HSK levels. Reading aids may need contextual corrections.
