@@ -46,7 +46,9 @@ credits. The app displays word/sentence and dictionary credits on its cards.
 
 ## Preparation changes
 
-Audio has been converted to mono 24 kHz AAC-LC at 48 kbps. Some sentence files
+Audio has been converted to mono 24 kHz AAC-LC at 48 kbps. Compatibility editions
+decode those same AAC sources into mono 16 kHz, 16-bit PCM WAV; their indexes
+retain the AAC source hashes as well as WAV hashes. Some sentence files
 are complete excerpts from longer corpus recordings, with exact source regions
 documented. No generated voice or sentence-extracted isolated words replace the
 named human sources. All files are technically verified; no native listening
